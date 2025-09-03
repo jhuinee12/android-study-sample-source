@@ -52,3 +52,6 @@ jetpack_sample_source/compose/compose_tutorial_inflearn/ComposeTutorialFatCalc/.
 jetpack_sample_source/compose/compose_tutorial_inflearn/myWebBrowser/.idea/
 jetpack_sample_source/compose/compose_tutorial_inflearn/digital_photo_frame/.idea/
 >>>>>>> inflearncomposeui/digital_frame
+flutter_sample_source/flutterCrudFirstSample/.idea/
+flutter_sample_source/flutterCrudFirstSample/.dart_tool/
+flutter_sample_source/flutterCrudSample/.idea/
